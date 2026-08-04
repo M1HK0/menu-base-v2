@@ -1,0 +1,13 @@
+build/
+frames/
+verify_*.png
+ref_*.png
+*.mp4
+.vs/
+CMakeUserPresets.json
+*.user
+*.aps
+*.exe
+*.pdb
+*.ilk
+*.obj
